@@ -43,11 +43,10 @@
         {{- end }}
       </div>
 
-      {{- /* The bio sits in the same column as the name so it wraps beside the
-             photo rather than clearing it. */ -}}
-      <div class="prose hero__bio">{{ .Content }}</div>
     </div>
   </div>
+
+  <div class="prose hero__bio">{{ .Content }}</div>
 
   {{- with site.Params.interests }}
   <div class="interests">

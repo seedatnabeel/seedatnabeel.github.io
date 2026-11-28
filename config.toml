@@ -49,16 +49,16 @@ disableKinds = ['taxonomy', 'term']
 # Both affiliations use text badges rather than logos.
 # The `abbr` field controls the text displayed in each badge.
 
+# Affiliations shown under the name in the header.
+
 [[params.affiliations]]
-  role = "Member of Technical Staff"
+  role = "Member of Technical Staff (AI Research)"
   org = "Lila Sciences"
-  abbr = "Lila.ai"
   url = "https://www.lila.ai/"
 
 [[params.affiliations]]
   role = "Honorary Research Associate"
   org = "Imperial College London"
-  abbr = "Imperial"
   url = "https://www.imperial.ac.uk/computing/"
 
 # Featured talk, shown between the bio and the publications.

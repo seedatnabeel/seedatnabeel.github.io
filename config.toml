@@ -14,7 +14,7 @@ disableKinds = ['taxonomy', 'term']
 
   # Used for JSON-LD jobTitle and the OG image alt text.
   # Only rendered under your name if no affiliations are set below.
-  role = "Member of Technical Staff, Lila Sciences"
+  role = "Member of Technical Staff (AI Research), Lila Sciences"
 
   email = "seedatnabeel@gmail.com"
   photo = "nabeel.jpg"
@@ -34,20 +34,13 @@ disableKinds = ['taxonomy', 'term']
     "Foundation Models & Post-Training",
     "LLM Agents & Reasoning",
     "LLM Evaluation & Verification",
-    "Reinforcement Learning",
+    "Reinforcement Learning & Environments",
     "Data-Centric AI & Synthetic Data",
     "AI for Scientific Discovery",
     "Trustworthy & Responsible AI",
   ]
 
 # --- sub-tables: nothing above this line may move below it -------------------
-
-# Affiliations row, shown under your name in the header.
-#
-# Lila Sciences is the primary affiliation, followed by Imperial College London.
-#
-# Both affiliations use text badges rather than logos.
-# The `abbr` field controls the text displayed in each badge.
 
 # Affiliations shown under the name in the header.
 

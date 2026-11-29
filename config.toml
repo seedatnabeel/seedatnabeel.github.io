@@ -24,7 +24,7 @@ disableKinds = ['taxonomy', 'term']
   twitterHandle = "NabeelSeedat01"
 
   # Number of news items shown before the "Show earlier news" expander.
-  newsRecent = 8
+  newsRecent = 10
 
   # Drop a PDF in static/ and set this to make the CV link appear.
   # cv = "/nabeel-seedat-cv.pdf"
@@ -101,13 +101,13 @@ disableKinds = ['taxonomy', 'term']
   weight = 1
 
 [[menu.main]]
-  name = "Publications"
-  url = "#publications"
+  name = "Research"
+  url = "#research"
   weight = 2
 
 [[menu.main]]
-  name = "Awards"
-  url = "#awards"
+  name = "Publications"
+  url = "#publications"
   weight = 3
 
 [[menu.main]]
@@ -119,3 +119,8 @@ disableKinds = ['taxonomy', 'term']
   name = "Talks"
   url = "#talks"
   weight = 5
+
+[[menu.main]]
+  name = "Awards"
+  url = "#awards"
+  weight = 6

@@ -5,7 +5,15 @@
 # "Show earlier news" expander.
 
 items:
-  - date: "Sept 2027"
+  - date: "Dec 2026"
+    body: |-
+      Our paper on [optimisation-like reasoning in LLMs over expanding search spaces](https://arxiv.org/abs/2606.05464) was accepted at **NeurIPS 2026**.
+
+  - date: "Nov 2026"
+    body: |-
+      Moderated a panel titled *AI at the Frontier: Technical Challenges and Policy Priorities* at Imperial College London’s AI Safety and Sovereignty Day.
+
+  - date: "Sept 2026"
     body: |-
       🔬 Excited to have joined [**Lila Sciences**](https://www.lila.ai/) as a **Member of Technical Staff**, working on **LLM post-training and frontier capabilities** towards building **scientific superintelligence**!
 

@@ -13,13 +13,9 @@
   {{- end }}
 
   <p class="pub__meta">
-    {{- with .venue }}<span class="pub__venue">{{ . }}</span>{{ end }}
+    {{- with .venue }}<span class="pub__venue venue-{{ lower (index (split . " ") 0) | urlize }}">{{ . }}</span>{{ end }}
     {{- if .preprint }}<span class="pub__tag">Preprint</span>{{ end }}
     {{- /* Only the paper link is shown; other link kinds in the data are ignored. */ -}}
-    {{- with .links.paper }}
-    <span class="pub__links">
-      <a href="{{ . }}" target="_blank" rel="noopener">paper</a>
-    </span>
-    {{- end }}
+    {{- with .links }}<span class="pub__links">{{ range $kind, $url := . }}<a href="{{ $url }}" target="_blank" rel="noopener">{{ $kind }}</a>{{ end }}</span>{{ end }}
   </p>
 </li>

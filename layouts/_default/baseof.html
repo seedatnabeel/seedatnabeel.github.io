@@ -32,6 +32,29 @@
 
         /* Show the name in the nav only once the hero heading has scrolled away,
            and add a hairline rule when the nav is no longer at the top. */
+        var search = document.getElementById("pub-search");
+        if (search) {
+          var groups = Array.from(document.querySelectorAll(".pubgroup"));
+          var defaults = groups.map(function(g){return g.open;});
+          search.addEventListener("input", function(){
+            var q = search.value.trim().toLowerCase();
+            groups.forEach(function(g,i){
+              var count = 0;
+              g.querySelectorAll(".pub").forEach(function(p){
+                p.hidden = !!q && !p.textContent.toLowerCase().includes(q);
+                if (!p.hidden) count++;
+              });
+              g.hidden = count === 0;
+              g.open = q ? count > 0 : defaults[i];
+              g.querySelector(".pubgroup__count").textContent = count;
+            });
+          });
+        }
+        var head = document.querySelector(".hero__head");
+        if (head && !matchMedia("(prefers-reduced-motion: reduce)").matches && matchMedia("(pointer:fine)").matches) {
+          head.addEventListener("pointermove",function(e){var r=head.getBoundingClientRect();head.style.setProperty("--dx", ((e.clientX-r.left)/r.width-.5)*12+"px");head.style.setProperty("--dy",((e.clientY-r.top)/r.height-.5)*8+"px");});
+          head.addEventListener("pointerleave",function(){head.style.setProperty("--dx","0px");head.style.setProperty("--dy","0px");});
+        }
         var hero = document.getElementById("hero-name");
         if (nav && hero && "IntersectionObserver" in window) {
           new IntersectionObserver(

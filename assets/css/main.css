@@ -1121,45 +1121,45 @@ h3.pubgroup__name,
     max-width: var(--w);
     padding-inline: var(--pad);
   }
-  body { font-size: 1.125rem; }
+  body { font-size: 1.25rem; }
   .hero { padding-top: clamp(1.5rem, 3vw, 2.75rem); }
   .hero__head { gap: clamp(1rem, 4vw, 3rem); }
   .hero__name { font-size: clamp(2.4rem, 4.8vw, 4.35rem); }
   .hero__photo { width: clamp(9rem, 17vw, 15rem); }
   .hero__contour { width: clamp(25rem, 46vw, 39rem); height: 24rem; right: -2rem; top: -3rem; }
-  .affil__text { font-size: 1.0625rem; line-height: 1.5; }
-  .hero__role { font-size: 1.0625rem; }
+  .affil__text { font-size: 1.1875rem; line-height: 1.5; }
+  .hero__role { font-size: 1.1875rem; }
   .hero__links { gap: .55rem; }
-  .hero__links a { font-size: .875rem; padding: .45rem .7rem; min-height: 2.25rem; }
-  .nav__links { font-size: .9375rem; }
+  .hero__links a { font-size: 1rem; padding: .45rem .7rem; min-height: 2.25rem; }
+  .nav__links { font-size: 1rem; }
   .nav__inner { gap: .8rem; }
   .theme-toggle { width: 2rem; height: 2rem; }
   .credentials > div { padding: clamp(.8rem, 1.3vw, 1.15rem); min-width: 0; overflow-wrap: anywhere; }
-  .credentials small { font-size: .75rem; }
-  .credentials b { font-size: 1rem; }
-  .credentials span { font-size: .875rem; line-height: 1.5; }
+  .credentials small { font-size: .8125rem; }
+  .credentials b { font-size: 1.125rem; }
+  .credentials span { font-size: 1rem; line-height: 1.5; }
   .section { padding-top: clamp(1.5rem, 2.5vw, 2.25rem); padding-bottom: clamp(1.25rem, 2vw, 1.75rem); }
   .section__title { font-size: clamp(1.75rem, 2.5vw, 2.25rem); margin-bottom: 1.2rem; }
-  .hero__bio { max-width: 95ch; font-size: clamp(1.125rem, 1rem + .35vw, 1.25rem); line-height: 1.68; }
+  .hero__bio { max-width: 88ch; font-size: clamp(1.25rem, 1.1rem + .35vw, 1.4375rem); line-height: 1.65; }
   .pillars { gap: clamp(1rem, 2.5vw, 2rem); }
-  .pillars h3 { font-size: clamp(1.4rem, 1.9vw, 1.65rem); }
-  .pillars p { font-size: 1rem; line-height: 1.55; }
+  .pillars h3 { font-size: clamp(1.55rem, 2vw, 1.8rem); }
+  .pillars p { font-size: 1.125rem; line-height: 1.55; }
   .pillars small { font-size: .8125rem; }
   .evolution { padding-block: 1.5rem; }
   .evolution h2 { font-size: .8125rem; }
-  .evolution b { font-size: .975rem; }
-  .evolution small, .evolution span { font-size: .875rem; }
-  .pub__title { font-size: clamp(1.2rem, 1.65vw, 1.4rem); line-height: 1.4; }
-  .pub__authors { font-size: 1rem; line-height: 1.55; overflow-wrap: anywhere; }
-  .pub__meta { font-size: .9375rem; }
-  .pub__venue { font-size: .8125rem; white-space: normal; }
-  h3.pubgroup__name, .pubgroup__name { font-size: .875rem; letter-spacing: .065em; }
+  .evolution b { font-size: 1.125rem; }
+  .evolution small, .evolution span { font-size: 1rem; }
+  .pub__title { font-size: clamp(1.35rem, 1.8vw, 1.55rem); line-height: 1.4; }
+  .pub__authors { font-size: 1.125rem; line-height: 1.55; overflow-wrap: anywhere; }
+  .pub__meta { font-size: 1.0625rem; }
+  .pub__venue { font-size: .9375rem; white-space: normal; }
+  h3.pubgroup__name, .pubgroup__name { font-size: 1rem; letter-spacing: .065em; }
   .pubgroup__count { font-size: .8125rem; }
-  .pub-search, .note { font-size: 1rem; }
+  .pub-search, .note { font-size: 1.125rem; }
   .pub-search input { font-size: 1rem; }
-  .news__body { font-size: 1.0625rem; }
+  .news__body { font-size: 1.1875rem; }
   .news__date, .talk__date, .award__date { font-size: .875rem; }
-  .talk__topic, .award__detail { font-size: 1rem; }
+  .talk__topic, .award__detail { font-size: 1.125rem; }
   .award__title { font-size: 1.25rem; }
   .news-more > summary, .footer { font-size: .9375rem; }
   .video__title { font-size: 1.25rem; }
@@ -1180,7 +1180,7 @@ h3.pubgroup__name,
 @media screen and (max-width: 760px) {
   .hero__photo { width: clamp(7.5rem, 20vw, 10rem); }
   .hero__name { font-size: clamp(2.3rem, 6.5vw, 3rem); }
-  .hero__bio { font-size: 1.125rem; }
+  .hero__bio { font-size: 1.1875rem; }
   .nav__links { min-width: 0; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; gap: .9rem; }
   .nav__links li { white-space: nowrap; }
   .nav__inner { justify-content: flex-start; }
@@ -1193,13 +1193,13 @@ h3.pubgroup__name,
   .hero__photo { order: -1; width: 8.25rem; }
   .hero__contour { width: 25rem; height: 19rem; right: -11rem; top: -2rem; }
   .hero__links a { min-height: 2.5rem; }
-  .affil__text { font-size: 1rem; }
-  .credentials b { font-size: .9375rem; }
-  .credentials span { font-size: .875rem; }
+  .affil__text { font-size: 1.0625rem; }
+  .credentials b { font-size: 1rem; }
+  .credentials span { font-size: 1rem; }
   .credentials > div { padding: .75rem; }
-  .hero__bio { font-size: 1.125rem; line-height: 1.65; }
-  .pub__authors { font-size: .9375rem; }
-  .pub__venue { font-size: .75rem; }
+  .hero__bio { font-size: 1.1875rem; line-height: 1.65; }
+  .pub__authors { font-size: 1rem; }
+  .pub__venue { font-size: .875rem; }
   .nav__links { font-size: .875rem; }
   .pub-search input { width: 100%; }
 }

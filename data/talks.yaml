@@ -2,6 +2,10 @@
 # `venue` is the host, `topic` is the subject, `date` is when.
 
 items:
+  - venue: "Imperial College London — AI Safety and Sovereignty Day"
+    topic: "Panel moderator: AI at the Frontier: Technical Challenges and Policy Priorities"
+    date: "Nov 2026"
+
   - venue: "GE Healthcare"
     topic: "Synthetic data"
     date: "Oct 2024"

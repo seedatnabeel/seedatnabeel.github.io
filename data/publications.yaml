@@ -17,6 +17,7 @@
 
 # Groups listed here render collapsed; everything else opens by default.
 collapsedTopics:
+  - "AI for Healthcare & Biomedical Engineering"
   - "Causal Inference & Structure Learning"
   - "Tutorials"
   - "Thesis"
@@ -25,9 +26,8 @@ topicOrder:
   - "Foundation Models"
   - "LLM Evaluation & Verification"
   - "LLM Agents & Reasoning"
-  - "Data-Centric AI"
+  - "Data-Centric AI & Synthetic Data"
   - "Trustworthy ML & Uncertainty Estimation"
-  - "Synthetic Data"
   - "AI for Healthcare & Biomedical Engineering"
   - "Causal Inference & Structure Learning"
   - "Tutorials"
@@ -108,11 +108,10 @@ items:
 
   # === LLM Agents & Reasoning ==============================================
 
-  - title: "Step-by-Step Optimization-like Reasoning in LLMs over Expanding Search Spaces"
+  - title: "Optimization-like Reasoning in LLMs over Expanding Search Spaces"
     authors: ["N. Astorga", "N. Seedat", "M. van der Schaar"]
-    venue: "arXiv"
+    venue: "NeurIPS 2026"
     year: 2026
-    preprint: true
     topic: "LLM Agents & Reasoning"
     links:
       paper: "https://arxiv.org/abs/2606.05464"
@@ -180,7 +179,7 @@ items:
     authors: ["N. Seedat", "J. Liu", "M. van der Schaar"]
     venue: "ICLR 2025 Workshop on Data Problems for Foundation Models"
     year: 2025
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/abs/2511.01015"
 
@@ -188,7 +187,7 @@ items:
     authors: ["E. Saveliev*", "J. Liu*", "N. Seedat*", "A. Boyd", "M. van der Schaar"]
     venue: "Journal of Data-centric Machine Learning Research (DMLR) & ICLR 2025 DATA-FM Workshop"
     year: 2025
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://data.mlr.press/assets/pdf/v02-28.pdf"
 
@@ -196,7 +195,7 @@ items:
     authors: ["J. Liu", "N. Seedat", "P. Cui", "M. van der Schaar"]
     venue: "ICLR 2025"
     year: 2025
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://openreview.net/forum?id=XQlccqJpCC"
 
@@ -204,7 +203,7 @@ items:
     authors: ["P. Rauba", "N. Seedat", "K. Kacprzyk", "M. van der Schaar"]
     venue: "NeurIPS 2024"
     year: 2024
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/abs/2411.00186"
 
@@ -212,7 +211,7 @@ items:
     authors: ["N. Seedat*", "N. Huynh*", "F. Imrie", "M. van der Schaar"]
     venue: "Journal of Data-centric Machine Learning Research (DMLR) & ICLR 2024 DMLR Workshop"
     year: 2024
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/abs/2406.13733"
 
@@ -220,7 +219,7 @@ items:
     authors: ["N. Seedat", "F. Imrie", "M. van der Schaar"]
     venue: "ICLR 2024"
     year: 2024
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/abs/2403.04551"
 
@@ -228,7 +227,7 @@ items:
     authors: ["H. Sun", "A. Chan", "N. Seedat", "A. Huyuk", "M. van der Schaar"]
     venue: "Journal of Data-centric Machine Learning Research (DMLR) & ICLR 2024 DMLR Workshop"
     year: 2024
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/abs/2311.14110"
 
@@ -236,7 +235,7 @@ items:
     authors: ["N. Huynh", "J. Berrevoets", "N. Seedat", "J. Crabbé", "Z. Qian", "M. van der Schaar"]
     venue: "AISTATS 2024"
     year: 2024
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/abs/2402.17599"
 
@@ -244,7 +243,7 @@ items:
     authors: ["N. Seedat", "F. Imrie", "M. van der Schaar"]
     venue: "IEEE Transactions on Artificial Intelligence, 2024"
     year: 2024
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://ieeexplore.ieee.org/abstract/document/10372382"
 
@@ -252,7 +251,7 @@ items:
     authors: ["N. Seedat*", "N. Huynh*", "B. van Breugel", "M. van der Schaar"]
     venue: "ICML 2024"
     year: 2024
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/abs/2312.12112"
 
@@ -260,7 +259,7 @@ items:
     authors: ["N. Seedat", "J. Crabbé", "Z. Qian", "M. van der Schaar"]
     venue: "NeurIPS 2023"
     year: 2023
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/abs/2310.18970"
 
@@ -268,7 +267,7 @@ items:
     authors: ["N. Seedat", "J. Crabbé", "I. Bica", "M. van der Schaar"]
     venue: "NeurIPS 2022"
     year: 2022
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/pdf/2210.13043.pdf"
 
@@ -276,7 +275,7 @@ items:
     authors: ["N. Seedat", "J. Crabbé", "M. van der Schaar"]
     venue: "ICML 2022 (Spotlight)"
     year: 2022
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://icml.cc/virtual/2022/spotlight/17080"
 
@@ -284,7 +283,7 @@ items:
     authors: ["H. Liu*", "N. Seedat*", "J. Ive"]
     venue: "Frontiers in Artificial Intelligence, 2024"
     year: 2024
-    topic: "Data-Centric AI"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2024.1374162/full"
 
@@ -374,19 +373,11 @@ items:
 
   # === Synthetic Data ======================================================
 
-  - title: "Curated LLM: Synergy of LLMs and Data Curation for tabular augmentation in ultra low-data regimes"
-    authors: ["N. Seedat*", "N. Huynh*", "B. van Breugel", "M. van der Schaar"]
-    venue: "ICML 2024"
-    year: 2024
-    topic: "Synthetic Data"
-    links:
-      paper: "https://arxiv.org/abs/2312.12112"
-
   - title: "Can You Rely on Your Model Evaluation? Improving Model Evaluation with Synthetic Test Data"
     authors: ["N. Seedat*", "B. van Breugel*", "F. Imrie", "M. van der Schaar"]
     venue: "NeurIPS 2023"
     year: 2023
-    topic: "Synthetic Data"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/pdf/2310.16524.pdf"
 
@@ -394,7 +385,7 @@ items:
     authors: ["L. Hansen*", "N. Seedat*", "M. van der Schaar", "A. Petrovic"]
     venue: "NeurIPS 2023 (Datasets & Benchmarks)"
     year: 2023
-    topic: "Synthetic Data"
+    topic: "Data-Centric AI & Synthetic Data"
     links:
       paper: "https://arxiv.org/pdf/2310.16981.pdf"
 

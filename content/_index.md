@@ -13,7 +13,7 @@ Previously, I was a Lead Research Scientist at **[Thomson Reuters](https://www.t
 
 I was also an ML Researcher at [AstraZeneca](https://www.astrazeneca.co.uk/), working on LLM verification, test-time scaling, and uncertainty quantification. Before my PhD, I worked on production ML systems as a Data Scientist focusing on Computer Vision at [Shutterstock (USA)](https://www.shutterstock.com) and as an ML Engineer focusing on NLP at [MultiChoice](https://www.multichoice.com/) (Africa's largest multimedia company).
 
-I also hold a Master's degree from [Cornell University](https://www.cornell.edu/), where I worked on Bayesian Deep Learning, as well as a Master's from the [University of the Witwatersrand (South Africa)](https://www.wits.ac.za/), where I worked on Signal Processing & ML for Parkinson's Disease. I hold a dual bachelor's in Information Engineering & Biomedical Engineering from the University of the Witwatersrand.
+My academic journey began at the [University of the Witwatersrand (Wits)](https://www.wits.ac.za/) in South Africa 🇿🇦, where I completed a dual bachelor's in Information Engineering & Biomedical Engineering and a Master's focusing on Signal Processing & ML for Parkinson's Disease. I also hold a Master's degree from [Cornell University](https://www.cornell.edu/), where I worked on Bayesian Deep Learning.
 
 Outside the research itself, I was named one of the Mail & Guardian's [**Top 200 Young South Africans**](https://mg.co.za/200-young-south-africans/) 🇿🇦.
 

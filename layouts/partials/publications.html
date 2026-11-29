@@ -21,18 +21,7 @@
     &ldquo;*&rdquo; denotes equal contribution.
   </p>
 
-  {{- with where $items "highlight" true }}
-  <details class="pubgroup" open>
-    <summary class="pubgroup__head">
-      <h3 class="pubgroup__name">Selected</h3>
-      <span class="pubgroup__count">{{ len . }}</span>
-    </summary>
-    <ul class="pubs">
-      {{- range . }}{{ partial "pub.html" . }}{{ end }}
-    </ul>
-  </details>
-  {{- end }}
-
+  <label class="pub-search">Search publications <input id="pub-search" type="search" placeholder="Title, author or venue"></label>
   {{- range $topic := $topics }}
     {{- $group := sort (where $items "topic" $topic) "year" "desc" }}
     {{- with $group }}
